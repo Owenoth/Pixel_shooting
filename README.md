@@ -27,6 +27,7 @@ Fight various enemies, use different weapons, and aim for the highest score!
 
 | Key | Action |
 |---|---|
+| J / L | Move |
 | X | Boost |
 | A / S | Change Weapon |
 | I / K | Fire |
